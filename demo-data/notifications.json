@@ -1,0 +1,42 @@
+[
+  {
+    "id": "n1",
+    "type": "project",
+    "title": "Project Milestone Completed",
+    "text": "E-Commerce Platform: UI/UX Design phase completed",
+    "timestamp": "2024-02-28 16:30",
+    "read": false
+  },
+  {
+    "id": "n2",
+    "type": "file",
+    "title": "New File Uploaded",
+    "text": "Michael Chen uploaded Chatbot Training Data.zip",
+    "timestamp": "2024-02-25 09:15",
+    "read": false
+  },
+  {
+    "id": "n3",
+    "type": "message",
+    "title": "New Message",
+    "text": "Sarah Johnson sent a message about the demo",
+    "timestamp": "2024-03-01 11:30",
+    "read": false
+  },
+  {
+    "id": "n4",
+    "type": "project",
+    "title": "Project Status Update",
+    "text": "Sustainability Dashboard reached 90% completion",
+    "timestamp": "2024-02-28 14:00",
+    "read": true
+  },
+  {
+    "id": "n5",
+    "type": "file",
+    "title": "File Updated",
+    "text": "Technical Specifications.docx was updated",
+    "timestamp": "2024-02-15 10:30",
+    "read": true
+  }
+]

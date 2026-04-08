@@ -1,0 +1,94 @@
+[
+  {
+    "id": "c1",
+    "name": "Acme Corporation",
+    "contact": "Sarah Johnson",
+    "email": "sarah.johnson@acme.com",
+    "phone": "+1 (555) 123-4567",
+    "company": "Acme Corporation",
+    "status": "active",
+    "projects": [
+      "p1",
+      "p2"
+    ],
+    "notes": "Long-term client since 2022. Specializes in retail software.",
+    "avatar": "#4F46E5",
+    "createdAt": "2022-03-15"
+  },
+  {
+    "id": "c2",
+    "name": "TechStart Inc",
+    "contact": "Michael Chen",
+    "email": "m.chen@techstart.io",
+    "phone": "+1 (555) 234-5678",
+    "company": "TechStart Inc",
+    "status": "active",
+    "projects": [
+      "p3"
+    ],
+    "notes": "Fast-growing startup focused on AI solutions.",
+    "avatar": "#10B981",
+    "createdAt": "2023-01-10"
+  },
+  {
+    "id": "c3",
+    "name": "Global Media Group",
+    "contact": "Emily Rodriguez",
+    "email": "emily.r@globalmedia.com",
+    "phone": "+1 (555) 345-6789",
+    "company": "Global Media Group",
+    "status": "active",
+    "projects": [
+      "p4",
+      "p5"
+    ],
+    "notes": "Major media company with multiple departments.",
+    "avatar": "#F59E0B",
+    "createdAt": "2022-08-20"
+  },
+  {
+    "id": "c4",
+    "name": "HealthFirst Medical",
+    "contact": "Dr. James Wilson",
+    "email": "j.wilson@healthfirst.med",
+    "phone": "+1 (555) 456-7890",
+    "company": "HealthFirst Medical",
+    "status": "inactive",
+    "projects": [
+      "p6"
+    ],
+    "notes": "Healthcare provider. Project on hold pending approval.",
+    "avatar": "#EF4444",
+    "createdAt": "2021-11-05"
+  },
+  {
+    "id": "c5",
+    "name": "EcoSolutions Ltd",
+    "contact": "Lisa Park",
+    "email": "lisa@ecosolutions.co",
+    "phone": "+1 (555) 567-8901",
+    "company": "EcoSolutions Ltd",
+    "status": "active",
+    "projects": [
+      "p7"
+    ],
+    "notes": "Environmental consulting firm with sustainability focus.",
+    "avatar": "#8B5CF6",
+    "createdAt": "2023-04-18"
+  },
+  {
+    "id": "c6",
+    "name": "FinanceHub Partners",
+    "contact": "Robert Taylor",
+    "email": "r.taylor@financehub.com",
+    "phone": "+1 (555) 678-9012",
+    "company": "FinanceHub Partners",
+    "status": "active",
+    "projects": [
+      "p8"
+    ],
+    "notes": "Financial services and consulting.",
+    "avatar": "#3B82F6",
+    "createdAt": "2022-06-30"
+  }
+]

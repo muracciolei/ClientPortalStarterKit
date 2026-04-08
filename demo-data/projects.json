@@ -1,0 +1,274 @@
+[
+  {
+    "id": "p1",
+    "name": "E-Commerce Platform Redesign",
+    "clientId": "c1",
+    "status": "active",
+    "progress": 75,
+    "startDate": "2024-01-15",
+    "endDate": "2024-06-30",
+    "description": "Complete redesign of the existing e-commerce platform with modern UI/UX and improved checkout flow.",
+    "budget": 85000,
+    "milestones": [
+      {
+        "id": "m1",
+        "name": "Requirements Gathering",
+        "status": "completed",
+        "date": "2024-01-30"
+      },
+      {
+        "id": "m2",
+        "name": "UI/UX Design",
+        "status": "completed",
+        "date": "2024-02-28"
+      },
+      {
+        "id": "m3",
+        "name": "Frontend Development",
+        "status": "in-progress",
+        "date": null
+      },
+      {
+        "id": "m4",
+        "name": "Backend Integration",
+        "status": "pending",
+        "date": null
+      },
+      {
+        "id": "m5",
+        "name": "Testing & Launch",
+        "status": "pending",
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "name": "Inventory Management System",
+    "clientId": "c1",
+    "status": "completed",
+    "progress": 100,
+    "startDate": "2023-06-01",
+    "endDate": "2023-12-15",
+    "description": "Custom inventory tracking system with barcode scanning and automated reordering.",
+    "budget": 65000,
+    "milestones": [
+      {
+        "id": "m6",
+        "name": "System Analysis",
+        "status": "completed",
+        "date": "2023-06-20"
+      },
+      {
+        "id": "m7",
+        "name": "Development",
+        "status": "completed",
+        "date": "2023-10-30"
+      },
+      {
+        "id": "m8",
+        "name": "User Training",
+        "status": "completed",
+        "date": "2023-12-10"
+      }
+    ]
+  },
+  {
+    "id": "p3",
+    "name": "AI Chatbot Integration",
+    "clientId": "c2",
+    "status": "active",
+    "progress": 45,
+    "startDate": "2024-02-01",
+    "endDate": "2024-05-31",
+    "description": "Integration of AI-powered chatbot for customer support automation.",
+    "budget": 42000,
+    "milestones": [
+      {
+        "id": "m9",
+        "name": "API Integration",
+        "status": "completed",
+        "date": "2024-02-20"
+      },
+      {
+        "id": "m10",
+        "name": "ML Model Training",
+        "status": "in-progress",
+        "date": null
+      },
+      {
+        "id": "m11",
+        "name": "Deployment",
+        "status": "pending",
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": "p4",
+    "name": "Content Management System",
+    "clientId": "c3",
+    "status": "active",
+    "progress": 60,
+    "startDate": "2023-11-01",
+    "endDate": "2024-04-30",
+    "description": "Enterprise CMS for managing multimedia content across all media channels.",
+    "budget": 95000,
+    "milestones": [
+      {
+        "id": "m12",
+        "name": "Architecture Design",
+        "status": "completed",
+        "date": "2023-11-20"
+      },
+      {
+        "id": "m13",
+        "name": "Core Development",
+        "status": "in-progress",
+        "date": null
+      },
+      {
+        "id": "m14",
+        "name": "Plugin System",
+        "status": "pending",
+        "date": null
+      },
+      {
+        "id": "m15",
+        "name": "Migration Tools",
+        "status": "pending",
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": "p5",
+    "name": "Video Streaming Platform",
+    "clientId": "c3",
+    "status": "on-hold",
+    "progress": 25,
+    "startDate": "2024-01-10",
+    "endDate": "2024-08-31",
+    "description": "Live streaming and video-on-demand platform for digital content distribution.",
+    "budget": 150000,
+    "milestones": [
+      {
+        "id": "m16",
+        "name": "Infrastructure Setup",
+        "status": "completed",
+        "date": "2024-01-25"
+      },
+      {
+        "id": "m17",
+        "name": "Video Player Development",
+        "status": "pending",
+        "date": null
+      },
+      {
+        "id": "m18",
+        "name": "CDN Integration",
+        "status": "pending",
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": "p6",
+    "name": "Patient Portal App",
+    "clientId": "c4",
+    "status": "on-hold",
+    "progress": 15,
+    "startDate": "2024-03-01",
+    "endDate": "2024-09-30",
+    "description": "HIPAA-compliant patient portal with appointment scheduling and medical records access.",
+    "budget": 120000,
+    "milestones": [
+      {
+        "id": "m19",
+        "name": "Security Audit",
+        "status": "in-progress",
+        "date": null
+      },
+      {
+        "id": "m20",
+        "name": "App Development",
+        "status": "pending",
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": "p7",
+    "name": "Sustainability Tracking Dashboard",
+    "clientId": "c5",
+    "status": "active",
+    "progress": 90,
+    "startDate": "2023-09-15",
+    "endDate": "2024-03-31",
+    "description": "Real-time dashboard for tracking carbon footprint and environmental metrics.",
+    "budget": 55000,
+    "milestones": [
+      {
+        "id": "m21",
+        "name": "Data Integration",
+        "status": "completed",
+        "date": "2023-10-30"
+      },
+      {
+        "id": "m22",
+        "name": "Dashboard Design",
+        "status": "completed",
+        "date": "2023-12-15"
+      },
+      {
+        "id": "m23",
+        "name": "Analytics Module",
+        "status": "completed",
+        "date": "2024-02-28"
+      },
+      {
+        "id": "m24",
+        "name": "Final Testing",
+        "status": "in-progress",
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": "p8",
+    "name": "Financial Reporting Suite",
+    "clientId": "c6",
+    "status": "active",
+    "progress": 35,
+    "startDate": "2024-01-20",
+    "endDate": "2024-07-31",
+    "description": "Comprehensive financial reporting and analytics suite with real-time data visualization.",
+    "budget": 78000,
+    "milestones": [
+      {
+        "id": "m25",
+        "name": "Requirements Analysis",
+        "status": "completed",
+        "date": "2024-02-05"
+      },
+      {
+        "id": "m26",
+        "name": "Data Modeling",
+        "status": "in-progress",
+        "date": null
+      },
+      {
+        "id": "m27",
+        "name": "Report Builder",
+        "status": "pending",
+        "date": null
+      },
+      {
+        "id": "m28",
+        "name": "Dashboard Views",
+        "status": "pending",
+        "date": null
+      }
+    ]
+  }
+]

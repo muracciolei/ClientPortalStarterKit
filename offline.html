@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline - Client Portal</title>
+    <style>
+        :root {
+            color-scheme: light dark;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            font-family: "Aptos", "Segoe UI", sans-serif;
+            background: #f8fafc;
+            color: #0f172a;
+            padding: 1.5rem;
+        }
+
+        .offline-card {
+            max-width: 28rem;
+            width: 100%;
+            border: 1px solid #cbd5e1;
+            border-radius: 14px;
+            background: #ffffff;
+            padding: 1.5rem;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+        }
+
+        h1 {
+            margin: 0 0 0.5rem;
+            font-size: 1.25rem;
+        }
+
+        p {
+            margin: 0;
+            line-height: 1.5;
+            color: #334155;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 1rem;
+            color: #2563eb;
+            font-weight: 600;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <article class="offline-card">
+        <h1>You are offline</h1>
+        <p>The Client Portal is available offline for cached pages and data. Reconnect to refresh live updates.</p>
+        <a href="./index.html#dashboard">Back to dashboard</a>
+    </article>
+</body>
+</html>

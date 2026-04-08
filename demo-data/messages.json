@@ -1,0 +1,105 @@
+[
+  {
+    "id": "conv1",
+    "clientId": "c1",
+    "participants": [
+      "John Doe",
+      "Sarah Johnson"
+    ],
+    "messages": [
+      {
+        "id": "msg1",
+        "sender": "Sarah Johnson",
+        "text": "Hi John, I wanted to check on the progress of the e-commerce redesign. Are we on track for the June deadline?",
+        "timestamp": "2024-03-01 09:30",
+        "read": true
+      },
+      {
+        "id": "msg2",
+        "sender": "John Doe",
+        "text": "Hi Sarah! Yes, we're currently at 75% completion. The frontend development is going smoothly and we should be ready for testing by mid-April.",
+        "timestamp": "2024-03-01 10:15",
+        "read": true
+      },
+      {
+        "id": "msg3",
+        "sender": "Sarah Johnson",
+        "text": "Great to hear! Can we schedule a demo for the stakeholders next week?",
+        "timestamp": "2024-03-01 10:45",
+        "read": true
+      },
+      {
+        "id": "msg4",
+        "sender": "John Doe",
+        "text": "Absolutely! How about Tuesday at 2 PM? I'll prepare a walkthrough of the main features.",
+        "timestamp": "2024-03-01 11:00",
+        "read": true
+      },
+      {
+        "id": "msg5",
+        "sender": "Sarah Johnson",
+        "text": "Tuesday at 2 PM works perfectly. Looking forward to it!",
+        "timestamp": "2024-03-01 11:30",
+        "read": false
+      }
+    ],
+    "lastActivity": "2024-03-01 11:30"
+  },
+  {
+    "id": "conv2",
+    "clientId": "c2",
+    "participants": [
+      "John Doe",
+      "Michael Chen"
+    ],
+    "messages": [
+      {
+        "id": "msg6",
+        "sender": "Michael Chen",
+        "text": "The AI chatbot demo was impressive! The team loved the natural language understanding.",
+        "timestamp": "2024-02-28 14:00",
+        "read": true
+      },
+      {
+        "id": "msg7",
+        "sender": "John Doe",
+        "text": "Thank you! We've been working hard on improving the conversation flow. The next phase will focus on custom intents.",
+        "timestamp": "2024-02-28 15:30",
+        "read": true
+      },
+      {
+        "id": "msg8",
+        "sender": "Michael Chen",
+        "text": "Sounds great. What's the timeline for the ML model improvements?",
+        "timestamp": "2024-02-28 16:00",
+        "read": false
+      }
+    ],
+    "lastActivity": "2024-02-28 16:00"
+  },
+  {
+    "id": "conv3",
+    "clientId": "c3",
+    "participants": [
+      "John Doe",
+      "Emily Rodriguez"
+    ],
+    "messages": [
+      {
+        "id": "msg9",
+        "sender": "Emily Rodriguez",
+        "text": "The CMS prototype looks fantastic! Really loving the media library features.",
+        "timestamp": "2024-03-02 11:00",
+        "read": true
+      },
+      {
+        "id": "msg10",
+        "sender": "John Doe",
+        "text": "Thanks Emily! We've added some advanced filtering and tagging capabilities that should make content management much easier.",
+        "timestamp": "2024-03-02 11:45",
+        "read": true
+      }
+    ],
+    "lastActivity": "2024-03-02 11:45"
+  }
+]

@@ -1,0 +1,202 @@
+{
+  "app": {
+    "name": "Portal del Cliente"
+  },
+  "nav": {
+    "dashboard": "Panel",
+    "clients": "Clientes",
+    "projects": "Proyectos",
+    "files": "Archivos",
+    "messages": "Mensajes",
+    "settings": "Configuración"
+  },
+  "dashboard": {
+    "title": "Panel",
+    "subtitle": "¡Bienvenido de nuevo! Esto es lo que está pasando con tus proyectos.",
+    "totalClients": "Total de Clientes",
+    "activeProjects": "Proyectos Activos",
+    "pendingTasks": "Proyectos Completados",
+    "totalFiles": "Actividad Reciente",
+    "projectProgress": "Progreso del Proyecto",
+    "recentActivity": "Actividad Reciente",
+    "recentFiles": "Archivos Recientes",
+    "quickStats": "Estadísticas Rápidas",
+    "completed": "Completado",
+    "inProgress": "En Progreso",
+    "onHold": "En Espera",
+    "viewAll": "Ver Todo",
+    "activeClients": "Clientes Activos",
+    "latestNotifications": "Notificaciones Recientes"
+  },
+  "clients": {
+    "title": "Clientes",
+    "subtitle": "Gestiona tus relaciones con clientes y su información.",
+    "addClient": "Agregar Cliente",
+    "searchPlaceholder": "Buscar clientes...",
+    "empty": {
+      "title": "No se encontraron clientes",
+      "description": "Agrega tu primer cliente para comenzar.",
+      "addFirst": "Agregar Primer Cliente"
+    }
+  },
+  "projects": {
+    "title": "Proyectos",
+    "subtitle": "Rastrea y gestiona todos tus proyectos en un solo lugar.",
+    "addProject": "Agregar Proyecto",
+    "searchPlaceholder": "Buscar proyectos...",
+    "empty": {
+      "title": "No se encontraron proyectos",
+      "description": "Crea tu primer proyecto para comenzar.",
+      "addFirst": "Crear Primer Proyecto"
+    }
+  },
+  "files": {
+    "title": "Archivos",
+    "subtitle": "Gestiona y comparte archivos con tus clientes.",
+    "upload": "Subir Archivo",
+    "downloadAll": "Descargar Todo",
+    "dragDrop": "Arrastra y suelta archivos aquí, o haz clic para explorar",
+    "supportedFormats": "Formatos soportados: PDF, DOC, DOCX, XLS, XLSX, PNG, JPG, ZIP",
+    "searchPlaceholder": "Buscar archivos...",
+    "name": "Nombre",
+    "category": "Categoría",
+    "project": "Proyecto",
+    "size": "Tamaño",
+    "date": "Fecha",
+    "actions": "Acciones",
+    "empty": {
+      "title": "No hay archivos subidos",
+      "description": "Sube tu primer archivo para comenzar.",
+      "uploadFirst": "Subir Primer Archivo"
+    },
+    "gridView": "Vista de cuadrícula",
+    "listView": "Vista de lista",
+    "previewAction": "Vista previa",
+    "previewTitle": "Vista previa del archivo"
+  },
+  "messages": {
+    "title": "Mensajes",
+    "subtitle": "Comunícate con tus clientes.",
+    "conversations": "Conversaciones",
+    "searchPlaceholder": "Buscar conversaciones...",
+    "selectConversation": "Selecciona una conversación para comenzar a escribir",
+    "typePlaceholder": "Escribe tu mensaje...",
+    "send": "Enviar mensaje",
+    "moreOptions": "Más opciones"
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Personaliza tu experiencia del portal.",
+    "profile": "Perfil",
+    "appearance": "Apariencia",
+    "language": "Idioma",
+    "notifications": "Notificaciones",
+    "profileSettings": "Configuración del Perfil",
+    "name": "Nombre",
+    "email": "Correo Electrónico",
+    "phone": "Teléfono",
+    "company": "Empresa",
+    "role": "Cargo",
+    "saveProfile": "Guardar Cambios",
+    "appearanceSettings": "Configuración de Apariencia",
+    "theme": "Tema",
+    "lightMode": "Modo Claro",
+    "darkMode": "Modo Oscuro",
+    "systemDefault": "Predeterminado del Sistema",
+    "accentColor": "Color de Acento",
+    "languageSettings": "Configuración de Idioma",
+    "defaultLanguage": "Idioma Predeterminado",
+    "languageHint": "Selecciona tu idioma preferido para la interfaz del portal. Esto se puede cambiar en cualquier momento.",
+    "notificationSettings": "Configuración de Notificaciones",
+    "notifyProjectUpdates": "Actualizaciones de Proyecto",
+    "notifyProjectUpdatesDesc": "Recibe notificaciones cuando el estado del proyecto cambie",
+    "notifyNewMessages": "Nuevos Mensajes",
+    "notifyNewMessagesDesc": "Recibe notificaciones cuando recibas nuevos mensajes",
+    "notifyFileUploads": "Subidas de Archivos",
+    "notifyFileUploadsDesc": "Recibe notificaciones cuando se suban archivos",
+    "notifyClientActivity": "Actividad del Cliente",
+    "notifyClientActivityDesc": "Recibe notificaciones sobre actividad del cliente"
+  },
+  "filters": {
+    "allStatus": "Todos los Estados",
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "completed": "Completado",
+    "onHold": "En Espera",
+    "allClients": "Todos los Clientes",
+    "allCategories": "Todas las Categorías",
+    "documents": "Documentos",
+    "images": "Imágenes",
+    "spreadsheets": "Hojas de Cálculo",
+    "archives": "Archivos Comprimidos",
+    "allProjects": "Todos los Proyectos"
+  },
+  "actions": {
+    "export": "Exportar",
+    "newProject": "Nuevo Proyecto",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "view": "Ver",
+    "download": "Descargar",
+    "upload": "Subir"
+  },
+  "notifications": {
+    "title": "Notificaciones",
+    "markAllRead": "Marcar todo como leído"
+  },
+  "user": {
+    "admin": "Administrador"
+  },
+  "accessibility": {
+    "skipToMain": "Saltar al contenido principal"
+  },
+  "status": {
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "pending": "Pendiente",
+    "completed": "Completado",
+    "onHold": "En Espera",
+    "inProgress": "En Progreso"
+  },
+  "common": {
+    "noData": "No hay datos disponibles",
+    "loading": "Cargando...",
+    "error": "Ocurrió un error",
+    "success": "Éxito",
+    "confirm": "Confirmar",
+    "close": "Cerrar",
+    "openMenu": "Abrir menú",
+    "unknown": "Desconocido",
+    "justNow": "Ahora",
+    "details": "Descripción"
+  },
+  "alerts": {
+    "dataFallback": "No se pudieron cargar algunos datos. Se activaron datos de respaldo.",
+    "notificationsRead": "Todas las notificaciones fueron marcadas como leídas.",
+    "validationRequired": "Completa todos los campos obligatorios.",
+    "clientAdded": "Cliente agregado correctamente.",
+    "projectAdded": "Proyecto agregado correctamente.",
+    "filesUploaded": "archivos subidos correctamente.",
+    "downloadStarted": "Descargando",
+    "downloadCompleted": "descargado correctamente.",
+    "noFilesToDownload": "No hay archivos disponibles para descargar.",
+    "downloadPackageReady": "Paquete de descarga listo.",
+    "messageSent": "Mensaje enviado.",
+    "newMessageFrom": "Nuevo mensaje de",
+    "profileSaved": "Perfil guardado correctamente.",
+    "notificationPrefsSaved": "Preferencias de notificación actualizadas."
+  },
+  "labels": {
+    "notes": "Notas",
+    "description": "Descripción",
+    "start": "Inicio",
+    "end": "Fin",
+    "budget": "Presupuesto",
+    "timeline": "Cronograma",
+    "uploadedBy": "Subido por",
+    "contact": "Contacto",
+    "selectClient": "Seleccionar cliente"
+  }
+}

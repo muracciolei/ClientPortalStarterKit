@@ -1,0 +1,186 @@
+/* ===================================
+   CSS Variables - Client Portal
+   =================================== */
+
+:root {
+    /* Primary Colors */
+    --color-primary: #4F46E5;
+    --color-primary-hover: #4338CA;
+    --color-primary-light: #EEF2FF;
+    --color-primary-dark: #3730A3;
+    
+    /* Secondary Colors */
+    --color-secondary: #64748B;
+    --color-secondary-hover: #475569;
+    --color-secondary-light: #F1F5F9;
+    
+    /* Success */
+    --color-success: #10B981;
+    --color-success-hover: #059669;
+    --color-success-light: #ECFDF5;
+    
+    /* Warning */
+    --color-warning: #F59E0B;
+    --color-warning-hover: #D97706;
+    --color-warning-light: #FFFBEB;
+    
+    /* Error */
+    --color-error: #EF4444;
+    --color-error-hover: #DC2626;
+    --color-error-light: #FEF2F2;
+    
+    /* Info */
+    --color-info: #3B82F6;
+    --color-info-hover: #2563EB;
+    --color-info-light: #EFF6FF;
+    
+    /* Accent Colors (for user selection) */
+    --color-accent: #4F46E5;
+    
+    /* Neutral Colors - Light Theme */
+    --bg-primary: #FFFFFF;
+    --bg-secondary: #F8FAFC;
+    --bg-tertiary: #F1F5F9;
+    --bg-elevated: #FFFFFF;
+    
+    --text-primary: #0F172A;
+    --text-secondary: #475569;
+    --text-tertiary: #94A3B8;
+    --text-inverse: #FFFFFF;
+    
+    --border-color: #E2E8F0;
+    --border-color-light: #F1F5F9;
+    --border-color-dark: #CBD5E1;
+    
+    /* Shadows - Light Theme */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    
+    /* Spacing */
+    --spacing-xs: 0.25rem;   /* 4px */
+    --spacing-sm: 0.5rem;    /* 8px */
+    --spacing-md: 1rem;      /* 16px */
+    --spacing-lg: 1.5rem;    /* 24px */
+    --spacing-xl: 2rem;      /* 32px */
+    --spacing-2xl: 3rem;     /* 48px */
+    --spacing-3xl: 4rem;     /* 64px */
+    
+    /* Border Radius */
+    --radius-sm: 0.25rem;   /* 4px */
+    --radius-md: 0.5rem;    /* 8px */
+    --radius-lg: 0.75rem;   /* 12px */
+    --radius-xl: 1rem;      /* 16px */
+    --radius-full: 9999px;
+    
+    /* Typography */
+    --font-family: 'Aptos', 'Segoe UI Variable', 'Segoe UI', 'Trebuchet MS', sans-serif;
+    --font-family-mono: 'Cascadia Code', 'Consolas', 'Roboto Mono', monospace;
+    
+    --font-size-xs: 0.75rem;    /* 12px */
+    --font-size-sm: 0.875rem;   /* 14px */
+    --font-size-base: 1rem;     /* 16px */
+    --font-size-lg: 1.125rem;   /* 18px */
+    --font-size-xl: 1.25rem;    /* 20px */
+    --font-size-2xl: 1.5rem;    /* 24px */
+    --font-size-3xl: 1.875rem;  /* 30px */
+    --font-size-4xl: 2.25rem;   /* 36px */
+    
+    --font-weight-light: 300;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    
+    --line-height-tight: 1.25;
+    --line-height-normal: 1.5;
+    --line-height-relaxed: 1.75;
+    
+    /* Layout */
+    --sidebar-width: 260px;
+    --sidebar-width-collapsed: 72px;
+    --header-height: 64px;
+    --content-max-width: 1400px;
+    
+    /* Transitions */
+    --transition-fast: 150ms ease;
+    --transition-normal: 250ms ease;
+    --transition-slow: 350ms ease;
+    --transition-bounce: 350ms cubic-bezier(0.34, 1.56, 0.64, 1);
+    
+    /* Z-Index */
+    --z-dropdown: 100;
+    --z-sticky: 200;
+    --z-fixed: 300;
+    --z-modal-backdrop: 400;
+    --z-modal: 500;
+    --z-popover: 600;
+    --z-tooltip: 700;
+    --z-toast: 800;
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --bg-primary: #0F172A;
+    --bg-secondary: #1E293B;
+    --bg-tertiary: #334155;
+    --bg-elevated: #1E293B;
+    
+    --text-primary: #F8FAFC;
+    --text-secondary: #CBD5E1;
+    --text-tertiary: #64748B;
+    --text-inverse: #0F172A;
+    
+    --border-color: #334155;
+    --border-color-light: #1E293B;
+    --border-color-dark: #475569;
+    
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.4);
+    
+    --color-primary-light: #312E81;
+    --color-secondary-light: #334155;
+    --color-success-light: #064E3B;
+    --color-warning-light: #78350F;
+    --color-error-light: #7F1D1D;
+    --color-info-light: #1E3A8A;
+}
+
+/* Accent Color Variations */
+[data-accent="blue"] {
+    --color-primary: #3B82F6;
+    --color-primary-hover: #2563EB;
+    --color-primary-light: #EFF6FF;
+    --color-primary-dark: #1D4ED8;
+}
+
+[data-accent="green"] {
+    --color-primary: #10B981;
+    --color-primary-hover: #059669;
+    --color-primary-light: #ECFDF5;
+    --color-primary-dark: #047857;
+}
+
+[data-accent="purple"] {
+    --color-primary: #8B5CF6;
+    --color-primary-hover: #7C3AED;
+    --color-primary-light: #F5F3FF;
+    --color-primary-dark: #6D28D9;
+}
+
+[data-accent="pink"] {
+    --color-primary: #EC4899;
+    --color-primary-hover: #DB2777;
+    --color-primary-light: #FDF2F8;
+    --color-primary-dark: #BE185D;
+}
+
+[data-accent="orange"] {
+    --color-primary: #F97316;
+    --color-primary-hover: #EA580C;
+    --color-primary-light: #FFF7ED;
+    --color-primary-dark: #C2410C;
+}

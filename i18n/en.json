@@ -1,0 +1,202 @@
+{
+  "app": {
+    "name": "Client Portal"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "clients": "Clients",
+    "projects": "Projects",
+    "files": "Files",
+    "messages": "Messages",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Welcome back! Here's what's happening with your projects.",
+    "totalClients": "Total Clients",
+    "activeProjects": "Active Projects",
+    "pendingTasks": "Completed Projects",
+    "totalFiles": "Recent Activity",
+    "projectProgress": "Project Progress",
+    "recentActivity": "Recent Activity",
+    "recentFiles": "Recent Files",
+    "quickStats": "Quick Stats",
+    "completed": "Completed",
+    "inProgress": "In Progress",
+    "onHold": "On Hold",
+    "viewAll": "View All",
+    "activeClients": "Active Clients",
+    "latestNotifications": "Latest Notifications"
+  },
+  "clients": {
+    "title": "Clients",
+    "subtitle": "Manage your client relationships and information.",
+    "addClient": "Add Client",
+    "searchPlaceholder": "Search clients...",
+    "empty": {
+      "title": "No clients found",
+      "description": "Add your first client to get started.",
+      "addFirst": "Add First Client"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Track and manage all your projects in one place.",
+    "addProject": "Add Project",
+    "searchPlaceholder": "Search projects...",
+    "empty": {
+      "title": "No projects found",
+      "description": "Create your first project to get started.",
+      "addFirst": "Add First Project"
+    }
+  },
+  "files": {
+    "title": "Files",
+    "subtitle": "Manage and share files with your clients.",
+    "upload": "Upload File",
+    "downloadAll": "Download All",
+    "dragDrop": "Drag and drop files here, or click to browse",
+    "supportedFormats": "Supported formats: PDF, DOC, DOCX, XLS, XLSX, PNG, JPG, ZIP",
+    "searchPlaceholder": "Search files...",
+    "name": "Name",
+    "category": "Category",
+    "project": "Project",
+    "size": "Size",
+    "date": "Date",
+    "actions": "Actions",
+    "empty": {
+      "title": "No files uploaded",
+      "description": "Upload your first file to get started.",
+      "uploadFirst": "Upload First File"
+    },
+    "gridView": "Grid view",
+    "listView": "List view",
+    "previewAction": "Preview",
+    "previewTitle": "File Preview"
+  },
+  "messages": {
+    "title": "Messages",
+    "subtitle": "Communicate with your clients.",
+    "conversations": "Conversations",
+    "searchPlaceholder": "Search conversations...",
+    "selectConversation": "Select a conversation to start messaging",
+    "typePlaceholder": "Type your message...",
+    "send": "Send message",
+    "moreOptions": "More options"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Customize your portal experience.",
+    "profile": "Profile",
+    "appearance": "Appearance",
+    "language": "Language",
+    "notifications": "Notifications",
+    "profileSettings": "Profile Settings",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "company": "Company",
+    "role": "Role",
+    "saveProfile": "Save Changes",
+    "appearanceSettings": "Appearance Settings",
+    "theme": "Theme",
+    "lightMode": "Light Mode",
+    "darkMode": "Dark Mode",
+    "systemDefault": "System Default",
+    "accentColor": "Accent Color",
+    "languageSettings": "Language Settings",
+    "defaultLanguage": "Default Language",
+    "languageHint": "Select your preferred language for the portal interface. This can be changed at any time.",
+    "notificationSettings": "Notification Settings",
+    "notifyProjectUpdates": "Project Updates",
+    "notifyProjectUpdatesDesc": "Get notified when project status changes",
+    "notifyNewMessages": "New Messages",
+    "notifyNewMessagesDesc": "Get notified when you receive new messages",
+    "notifyFileUploads": "File Uploads",
+    "notifyFileUploadsDesc": "Get notified when files are uploaded",
+    "notifyClientActivity": "Client Activity",
+    "notifyClientActivityDesc": "Get notified about client activity"
+  },
+  "filters": {
+    "allStatus": "All Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "completed": "Completed",
+    "onHold": "On Hold",
+    "allClients": "All Clients",
+    "allCategories": "All Categories",
+    "documents": "Documents",
+    "images": "Images",
+    "spreadsheets": "Spreadsheets",
+    "archives": "Archives",
+    "allProjects": "All Projects"
+  },
+  "actions": {
+    "export": "Export",
+    "newProject": "New Project",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "download": "Download",
+    "upload": "Upload"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAllRead": "Mark all as read"
+  },
+  "user": {
+    "admin": "Administrator"
+  },
+  "accessibility": {
+    "skipToMain": "Skip to main content"
+  },
+  "status": {
+    "active": "Active",
+    "inactive": "Inactive",
+    "pending": "Pending",
+    "completed": "Completed",
+    "onHold": "On Hold",
+    "inProgress": "In Progress"
+  },
+  "common": {
+    "noData": "No data available",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "confirm": "Confirm",
+    "close": "Close",
+    "openMenu": "Open menu",
+    "unknown": "Unknown",
+    "justNow": "Just now",
+    "details": "Description"
+  },
+  "alerts": {
+    "dataFallback": "Some data could not be loaded. Fallback data is active.",
+    "notificationsRead": "All notifications marked as read.",
+    "validationRequired": "Please fill in all required fields.",
+    "clientAdded": "Client added successfully.",
+    "projectAdded": "Project added successfully.",
+    "filesUploaded": "files uploaded successfully.",
+    "downloadStarted": "Downloading",
+    "downloadCompleted": "downloaded successfully.",
+    "noFilesToDownload": "No files available to download.",
+    "downloadPackageReady": "Download package ready.",
+    "messageSent": "Message sent.",
+    "newMessageFrom": "New message from",
+    "profileSaved": "Profile saved successfully.",
+    "notificationPrefsSaved": "Notification preferences updated."
+  },
+  "labels": {
+    "notes": "Notes",
+    "description": "Description",
+    "start": "Start",
+    "end": "End",
+    "budget": "Budget",
+    "timeline": "Timeline",
+    "uploadedBy": "Uploaded By",
+    "contact": "Contact",
+    "selectClient": "Select client"
+  }
+}

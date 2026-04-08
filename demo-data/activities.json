@@ -1,0 +1,37 @@
+[
+  {
+    "id": "a1",
+    "type": "project",
+    "title": "Project Progress Updated",
+    "description": "E-Commerce Platform redesign updated to 75%",
+    "timestamp": "2024-03-01 08:00"
+  },
+  {
+    "id": "a2",
+    "type": "file",
+    "title": "File Uploaded",
+    "description": "API Documentation.pdf was uploaded to AI Chatbot project",
+    "timestamp": "2024-03-02 09:15"
+  },
+  {
+    "id": "a3",
+    "type": "message",
+    "title": "New Message",
+    "description": "Sarah Johnson sent a message about demo scheduling",
+    "timestamp": "2024-03-01 11:30"
+  },
+  {
+    "id": "a4",
+    "type": "client",
+    "title": "Client Updated",
+    "description": "TechStart Inc profile information updated",
+    "timestamp": "2024-02-28 14:00"
+  },
+  {
+    "id": "a5",
+    "type": "project",
+    "title": "Milestone Completed",
+    "description": "Analytics Module completed for Sustainability Dashboard",
+    "timestamp": "2024-02-28 16:30"
+  }
+]
